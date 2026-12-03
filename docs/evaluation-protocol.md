@@ -1,0 +1,4 @@
+# Evaluation protocol (proposed)
+Pre-register hypotheses, baseline models, dataset construction, split rules, sample sizes, evaluation criteria and failure handling before experiments. Freeze a held-out dataset by dialogue, participant (if applicable) and scenario to prevent leakage. Compare cognition-only, local-language and authorized baseline configurations using identical inputs.
+
+Report directive adherence with reviewer agreement, task quality, uncertainty, p50/p95 latency, measured hardware and runtime versions, observed policy failures and confidence intervals where appropriate. Record failures and limitations as well as successes. Distinguish synthetic tests from real-world evaluation. A zero observed failure count is not a guarantee of safety.

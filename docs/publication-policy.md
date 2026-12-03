@@ -1,0 +1,2 @@
+# Publication policy
+Publish research questions, methods, appropriately licensed examples, reproducible measurements and limitations. Do not publish private code, personal or customer data, credentials, internal infrastructure details or confidential third-party materials. Obtain consent and appropriate ethics review before collecting participant speech or behavioural data. Do not claim medical diagnosis, validated emotional inference or safety guarantees without adequate evidence. Review data and model licenses before distribution.

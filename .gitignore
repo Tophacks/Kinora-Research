@@ -1,0 +1,9 @@
+.env
+.env.*
+private-data/
+raw-recordings/
+checkpoints/
+*.wav
+*.mp3
+*.gguf
+*.safetensors
